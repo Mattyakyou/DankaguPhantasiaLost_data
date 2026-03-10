@@ -1,0 +1,3908 @@
+[
+    {
+        "meta": {
+            "title": "幻想に咲いた花",
+            "chapter": "通常",
+            "BPM-min": "186",
+            "BPM-max": "186"
+        },
+        "data": {
+            "E": "3",
+            "N": "11",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "幽霊楽団　～ Phantom Ensemble",
+            "chapter": "通常",
+            "BPM-min": "156",
+            "BPM-max": "156"
+        },
+        "data": {
+            "E": "4",
+            "N": "15",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Bad Apple!! feat.nomico",
+            "chapter": "通常",
+            "BPM-min": "138",
+            "BPM-max": "138"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "14",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "チルノのパーフェクトさんすう教室",
+            "chapter": "通常",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "マツヨイナイトバグ",
+            "chapter": "通常",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "8",
+            "N": "17",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "幻想郷ふしぎ大発見V2",
+            "chapter": "通常",
+            "BPM-min": "138",
+            "BPM-max": "138"
+        },
+        "data": {
+            "E": "1",
+            "N": "11",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "明星ロケット",
+            "chapter": "通常",
+            "BPM-min": "168",
+            "BPM-max": "168"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "21",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Sweets Time",
+            "chapter": "DLC3",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "月に叢雲華に風",
+            "chapter": "通常",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "2",
+            "N": "10",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "紅星ミゼラブル～廃憶編",
+            "chapter": "通常",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "フラグメンツ",
+            "chapter": "通常",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ゆけむり魂温泉Ⅱ",
+            "chapter": "通常",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "3",
+            "N": "11",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "有頂天ドリーマーズ",
+            "chapter": "通常",
+            "BPM-min": "188",
+            "BPM-max": "188"
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "HANIPAGANDA",
+            "chapter": "通常",
+            "BPM-min": "181",
+            "BPM-max": "181"
+        },
+        "data": {
+            "E": "7",
+            "N": "11",
+            "H": "18",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "嘘と慟哭",
+            "chapter": "通常",
+            "BPM-min": "171",
+            "BPM-max": "171"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "絡繰りドール",
+            "chapter": "通常",
+            "BPM-min": 152,
+            "BPM-max": 160
+        },
+        "data": {
+            "E": "1",
+            "N": "7",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "郷愁のロンド",
+            "chapter": "通常",
+            "BPM-min": "130",
+            "BPM-max": "130"
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "儚きもの人間",
+            "chapter": "通常",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "10",
+            "N": "17",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "黄金航路",
+            "chapter": "通常",
+            "BPM-min": "139",
+            "BPM-max": "139"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ひとつよがりの逃避行",
+            "chapter": "DLC2",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "7",
+            "N": "13",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "下克上々",
+            "chapter": "DLC3",
+            "BPM-min": "164",
+            "BPM-max": "164"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "17",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "断罪は遍く人間の元に",
+            "chapter": "通常",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "7",
+            "N": "15",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "POKER FACE",
+            "chapter": "DLC1",
+            "BPM-min": "130",
+            "BPM-max": "130"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Scream Out!",
+            "chapter": "DLC2",
+            "BPM-min": "165",
+            "BPM-max": "165"
+        },
+        "data": {
+            "E": "7",
+            "N": "12",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "レザマリでもつらくないっ!",
+            "chapter": "DLC4",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "ナイト・オブ・ナイツ",
+            "chapter": "通常",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "待チ人ハ来ズ。",
+            "chapter": "通常",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Against, Perfect Cherry Blossom",
+            "chapter": "DLC2",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "3",
+            "N": "13",
+            "H": "16",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "Paranoia",
+            "chapter": "DLC1",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "SAMURAI GHOST GIRL, KILL! KILL!",
+            "chapter": "DLC2",
+            "BPM-min": 133,
+            "BPM-max": 158
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Sadistic Love - ダンカグver",
+            "chapter": "通常",
+            "BPM-min": "168",
+            "BPM-max": "168"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Help me, ERINNNNNN!! (Band ver.)",
+            "chapter": "通常",
+            "BPM-min": 182,
+            "BPM-max": 184
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "トランスダンスアナーキー",
+            "chapter": "DLC1",
+            "BPM-min": "195",
+            "BPM-max": "195"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "18",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "The Karasu Wind",
+            "chapter": "DLC1",
+            "BPM-min": "152",
+            "BPM-max": "152"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "drizzly rain",
+            "chapter": "通常",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "SACRIFICE",
+            "chapter": "DLC1",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "20",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "ウサテイ20XX",
+            "chapter": "DLC3",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "2",
+            "N": "10",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Lotus Love",
+            "chapter": "DLC4",
+            "BPM-min": "127",
+            "BPM-max": "127"
+        },
+        "data": {
+            "E": "5",
+            "N": "14",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "ソリッド",
+            "chapter": "DLC3",
+            "BPM-min": "222",
+            "BPM-max": "222"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "無生命サーフェス",
+            "chapter": "DLC1",
+            "BPM-min": "152",
+            "BPM-max": "152"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "flanticnight",
+            "chapter": "DLC4",
+            "BPM-min": "220",
+            "BPM-max": "220"
+        },
+        "data": {
+            "E": "3",
+            "N": "15",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "フォールオブフォール",
+            "chapter": "通常",
+            "BPM-min": "152",
+            "BPM-max": "152"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "16",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "far away",
+            "chapter": "DLC2",
+            "BPM-min": "174",
+            "BPM-max": "174"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "神霊廟秋祭りっ！",
+            "chapter": "DLC2",
+            "BPM-min": "132",
+            "BPM-max": "132"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "聖徳伝説　～ True Administrator(深秘録Version)",
+            "chapter": "DLC2",
+            "BPM-min": "162",
+            "BPM-max": "162"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "19",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "巡るHarvest",
+            "chapter": "通常",
+            "BPM-min": "148",
+            "BPM-max": "148"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "15",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "響縁",
+            "chapter": "DLC4",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "6",
+            "N": "11",
+            "H": "17",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "PanneDemonology",
+            "chapter": "DLC1",
+            "BPM-min": "177",
+            "BPM-max": "177"
+        },
+        "data": {
+            "E": "6",
+            "N": "9",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Christmas Bomb!!",
+            "chapter": "DLC1",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "8",
+            "N": "16",
+            "H": "22",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "エピクロスの虹はもう見えない",
+            "chapter": "通常",
+            "BPM-min": "155",
+            "BPM-max": "155"
+        },
+        "data": {
+            "E": "2",
+            "N": "9",
+            "H": "16",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "レイセン・オカルティア [東方深秘録 Re: Arrange]",
+            "chapter": "通常",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "5",
+            "N": "14",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "23145EASONS",
+            "chapter": "DLC3",
+            "BPM-min": "174",
+            "BPM-max": "174"
+        },
+        "data": {
+            "E": "5",
+            "N": "15",
+            "H": "20",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "あうんどばいみー",
+            "chapter": "DLC3",
+            "BPM-min": "178",
+            "BPM-max": "178"
+        },
+        "data": {
+            "E": "7",
+            "N": "16",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "あいつはイカサマをしている",
+            "chapter": "DLC3",
+            "BPM-min": 97.4,
+            "BPM-max": 214
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "17",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "Unprivileged Access",
+            "chapter": "通常",
+            "BPM-min": "139",
+            "BPM-max": "139"
+        },
+        "data": {
+            "E": "5",
+            "N": "14",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Spring of Dreams",
+            "chapter": "通常",
+            "BPM-min": "153",
+            "BPM-max": "153"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "White Lotus...",
+            "chapter": "通常",
+            "BPM-min": "135",
+            "BPM-max": "135"
+        },
+        "data": {
+            "E": "7",
+            "N": "12",
+            "H": "14",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "SEE YOU AGAIN!",
+            "chapter": "DLC3",
+            "BPM-min": "215",
+            "BPM-max": "215"
+        },
+        "data": {
+            "E": "10",
+            "N": "16",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Starlight Dance Floor (D.M.K. edit)",
+            "chapter": "通常",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "3",
+            "N": "11",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ファビュラス",
+            "chapter": "DLC4",
+            "BPM-min": "158",
+            "BPM-max": "158"
+        },
+        "data": {
+            "E": "11",
+            "N": "16",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "悪戯センセーション",
+            "chapter": "通常",
+            "BPM-min": "192",
+            "BPM-max": "192"
+        },
+        "data": {
+            "E": "11",
+            "N": "17",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "解けないように",
+            "chapter": "DLC2",
+            "BPM-min": 112,
+            "BPM-max": 180
+        },
+        "data": {
+            "E": "4",
+            "N": "10",
+            "H": "19",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "ハルトマンの妖怪少女",
+            "chapter": "通常",
+            "BPM-min": 157,
+            "BPM-max": 170
+        },
+        "data": {
+            "E": "2",
+            "N": "9",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "キング・オブ・ザ・説教",
+            "chapter": "DLC2",
+            "BPM-min": 132,
+            "BPM-max": 175
+        },
+        "data": {
+            "E": "9",
+            "N": "15",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "愛き夜道 (feat. ランコ, 雨天決行)",
+            "chapter": "DLC1",
+            "BPM-min": "136",
+            "BPM-max": "136"
+        },
+        "data": {
+            "E": "4",
+            "N": "10",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Ilias",
+            "chapter": "DLC4",
+            "BPM-min": "176",
+            "BPM-max": "176"
+        },
+        "data": {
+            "E": "3",
+            "N": "11",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Rainy, rainy days",
+            "chapter": "DLC2",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "LOVE EAST",
+            "chapter": "DLC2",
+            "BPM-min": "168",
+            "BPM-max": "168"
+        },
+        "data": {
+            "E": "7",
+            "N": "11",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "マリオネットメトロポリス",
+            "chapter": "DLC4",
+            "BPM-min": "118",
+            "BPM-max": "118"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "さようなら。ありがとう。",
+            "chapter": "通常",
+            "BPM-min": "80",
+            "BPM-max": "80"
+        },
+        "data": {
+            "E": "1",
+            "N": "7",
+            "H": "15",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "地の色は黄色",
+            "chapter": "DLC3",
+            "BPM-min": "144",
+            "BPM-max": "144"
+        },
+        "data": {
+            "E": "2",
+            "N": "9",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "天使の腕試し",
+            "chapter": "DLC4",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "5",
+            "N": "8",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "妖々跋扈　～ Who done it!",
+            "chapter": "DLC2",
+            "BPM-min": "156",
+            "BPM-max": "156"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "21",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "Ayakashi set 14 Another ～ 夜が降りてくる",
+            "chapter": "DLC3",
+            "BPM-min": "133",
+            "BPM-max": "133"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Breaking the Silence",
+            "chapter": "通常",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "20",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "ボーダーオブライフ",
+            "chapter": "通常",
+            "BPM-min": "152",
+            "BPM-max": "152"
+        },
+        "data": {
+            "E": "6",
+            "N": "16",
+            "H": "22",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "遥か遠く遥か彼方",
+            "chapter": "通常",
+            "BPM-min": "158",
+            "BPM-max": "158"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "フォックスバレット",
+            "chapter": "通常",
+            "BPM-min": "183",
+            "BPM-max": "183"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "15",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "芥川龍之介の河童",
+            "chapter": "DLC4",
+            "BPM-min": "173",
+            "BPM-max": "173"
+        },
+        "data": {
+            "E": "6",
+            "N": "11",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Lucent Wish",
+            "chapter": "通常",
+            "BPM-min": "158",
+            "BPM-max": "158"
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "ミシャグジ・エンパイア",
+            "chapter": "DLC4",
+            "BPM-min": "185",
+            "BPM-max": "185"
+        },
+        "data": {
+            "E": "9",
+            "N": "15",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Hell's Sun",
+            "chapter": "DLC1",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "6",
+            "N": "16",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "天衣無縫",
+            "chapter": "通常",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "7",
+            "N": "12",
+            "H": "15",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "BURN IN HELL",
+            "chapter": "DLC3",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "幻想症候群",
+            "chapter": "DLC1",
+            "BPM-min": "148",
+            "BPM-max": "148"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "ネイティブフェイス(ダンカグ special ver.)",
+            "chapter": "通常",
+            "BPM-min": 150,
+            "BPM-max": 188
+        },
+        "data": {
+            "E": "8",
+            "N": "17",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Night's Dream (D.M.K. edit)",
+            "chapter": "DLC3",
+            "BPM-min": "186",
+            "BPM-max": "186"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "15",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "パンドラ",
+            "chapter": "DLC2",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "偶像に世界を委ねて(marasy piano ver.)",
+            "chapter": "DLC1",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "15",
+            "N": "18",
+            "H": "24",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Iconoclasm",
+            "chapter": "DLC4",
+            "BPM-min": "141",
+            "BPM-max": "141"
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "supernatural",
+            "chapter": "DLC4",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "9",
+            "N": "14",
+            "H": "21",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "U.N.オーエンは彼女なのか？",
+            "chapter": "通常",
+            "BPM-min": 151,
+            "BPM-max": 155
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "ヒトリシズカ(Marcia Cover Version)",
+            "chapter": "DLC1",
+            "BPM-min": "126",
+            "BPM-max": "126"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "18",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "An stoirm",
+            "chapter": "通常",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "4",
+            "N": "8",
+            "H": "17",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "Hollow Masquerade",
+            "chapter": "DLC3",
+            "BPM-min": "148",
+            "BPM-max": "148"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "カリスマ煉獄天神",
+            "chapter": "DLC4",
+            "BPM-min": "137",
+            "BPM-max": "137"
+        },
+        "data": {
+            "E": "5",
+            "N": "14",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Mami Mami Zone",
+            "chapter": "DLC2",
+            "BPM-min": "173",
+            "BPM-max": "173"
+        },
+        "data": {
+            "E": "11",
+            "N": "16",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "GAME OVER (In Disarray)",
+            "chapter": "DLC4",
+            "BPM-min": "125",
+            "BPM-max": "125"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "21",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "砕月",
+            "chapter": "DLC1",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "2",
+            "N": "12",
+            "H": "19",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "博麗神社町内会音頭",
+            "chapter": "DLC4",
+            "BPM-min": "156",
+            "BPM-max": "156"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "16",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "黒い海に紅く　～ Legendary Fish",
+            "chapter": "通常",
+            "BPM-min": "130",
+            "BPM-max": "130"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "絶望的不協和音",
+            "chapter": "DLC4",
+            "BPM-min": "178",
+            "BPM-max": "178"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Resonance　～ 私たらしめるもの",
+            "chapter": "通常",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "6",
+            "N": "12",
+            "H": "15",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Hands (feat. AO, らっぷびと)",
+            "chapter": "DLC3",
+            "BPM-min": "100",
+            "BPM-max": "100"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Dial Connected",
+            "chapter": "DLC1",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "16",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "らいぶおあらいぶ!",
+            "chapter": "通常",
+            "BPM-min": "135",
+            "BPM-max": "135"
+        },
+        "data": {
+            "E": "7",
+            "N": "16",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Karma D-Live",
+            "chapter": "通常",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "紅楼　～ Eastern Dream...",
+            "chapter": "通常",
+            "BPM-min": "129",
+            "BPM-max": "129"
+        },
+        "data": {
+            "E": "2",
+            "N": "8",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Bad Apple!! feat.nomico(Tetsuya Komuro Remix)",
+            "chapter": "DLC1",
+            "BPM-min": "135",
+            "BPM-max": "135"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "15",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "Aestivalis(ダンマクカグラEdit)",
+            "chapter": "DLC3",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "WARNING×WARNING×WARNING",
+            "chapter": "DLC3",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "天狗ノ華",
+            "chapter": "通常",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "8",
+            "N": "15",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "瞬環フォトグラフィー",
+            "chapter": "DLC4",
+            "BPM-min": "176",
+            "BPM-max": "176"
+        },
+        "data": {
+            "E": "6",
+            "N": "11",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "はなまる！さいきょうハイパーチルノ",
+            "chapter": "DLC1",
+            "BPM-min": "181",
+            "BPM-max": "181"
+        },
+        "data": {
+            "E": "7",
+            "N": "11",
+            "H": "20",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "スカーレット警察のゲットーパトロール24時",
+            "chapter": "通常",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "7",
+            "N": "12",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Ford Stream",
+            "chapter": "DLC3",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "夜空と人形",
+            "chapter": "通常",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Painting The Lips Red",
+            "chapter": "DLC2",
+            "BPM-min": "114",
+            "BPM-max": "114"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "14",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "影狼ちゃん月に吠える (Dankagu Edit)",
+            "chapter": "DLC3",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "4",
+            "N": "14",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "ってゐ！ ～えいえんてゐver～",
+            "chapter": "通常",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "19",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "月まで届け、不死の煙",
+            "chapter": "通常",
+            "BPM-min": 148,
+            "BPM-max": 164
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "ピュアヒューリーズ　～ 心の在処",
+            "chapter": "通常",
+            "BPM-min": "176",
+            "BPM-max": "176"
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "21",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "色は匂へど散りぬるを",
+            "chapter": "通常",
+            "BPM-min": "138",
+            "BPM-max": "138"
+        },
+        "data": {
+            "E": "3",
+            "N": "7",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "天弓天華オトハナビ",
+            "chapter": "DLC1",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "8",
+            "N": "15",
+            "H": "22",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "ハートビートは鳴りやまない",
+            "chapter": "DLC4",
+            "BPM-min": "132",
+            "BPM-max": "132"
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Night Flight Believer",
+            "chapter": "通常",
+            "BPM-min": "189",
+            "BPM-max": "189"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "DesireDrive",
+            "chapter": "DLC2",
+            "BPM-min": "184",
+            "BPM-max": "184"
+        },
+        "data": {
+            "E": "9",
+            "N": "16",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "月齢11.3のキャンドルマジック",
+            "chapter": "DLC4",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "4",
+            "N": "15",
+            "H": "20",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "ハウリング",
+            "chapter": "DLC1",
+            "BPM-min": "184",
+            "BPM-max": "184"
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Can't look away",
+            "chapter": "DLC2",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "9",
+            "N": "15",
+            "H": "20",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Romantic Fall feat. 綾倉盟",
+            "chapter": "DLC4",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "16",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "幻想河童行進曲(feat. ｙｔｒ)",
+            "chapter": "DLC3",
+            "BPM-min": "145",
+            "BPM-max": "145"
+        },
+        "data": {
+            "E": "3",
+            "N": "14",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Re:Unknown X",
+            "chapter": "通常",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "13",
+            "N": "21",
+            "H": "26",
+            "L": "X"
+        }
+    },
+    {
+        "meta": {
+            "title": "LOSTPHANTASIA",
+            "chapter": "通常",
+            "BPM-min": "133",
+            "BPM-max": "133"
+        },
+        "data": {
+            "E": "7",
+            "N": "13",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Spider's Blood",
+            "chapter": "通常",
+            "BPM-min": "164",
+            "BPM-max": "164"
+        },
+        "data": {
+            "E": "5",
+            "N": "15",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "あの日の蜃気楼",
+            "chapter": "通常",
+            "BPM-min": "205",
+            "BPM-max": "205"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ブレイズ・アップ・ソング",
+            "chapter": "通常",
+            "BPM-min": "163",
+            "BPM-max": "163"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "DREAMIN' TURBO [DJ Command Remix]",
+            "chapter": "通常",
+            "BPM-min": "158",
+            "BPM-max": "158"
+        },
+        "data": {
+            "E": "8",
+            "N": "17",
+            "H": "23",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "穢れを纏いて籠め籠め (2024 Dankagu Edit)",
+            "chapter": "通常",
+            "BPM-min": 86,
+            "BPM-max": 140
+        },
+        "data": {
+            "E": "12",
+            "N": "15",
+            "H": "22",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "最終鬼畜妹フランドール・S",
+            "chapter": "通常",
+            "BPM-min": "199.95",
+            "BPM-max": "199.95"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "フロム・ロスト・トゥ・エギゼキストラ",
+            "chapter": "通常",
+            "BPM-min": 87,
+            "BPM-max": 130
+        },
+        "data": {
+            "E": "2",
+            "N": "7",
+            "H": "22",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "雪琥珀-snow amber- Remix",
+            "chapter": "通常",
+            "BPM-min": "143",
+            "BPM-max": "143"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "囲い無き世は一期の月影",
+            "chapter": "通常",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "ワンルール・ゲームチェンジャー",
+            "chapter": "DLC1",
+            "BPM-min": 142,
+            "BPM-max": 213
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "現夢-genmu-",
+            "chapter": "DLC1",
+            "BPM-min": "155",
+            "BPM-max": "155"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "幻想のサテライト",
+            "chapter": "DLC1",
+            "BPM-min": "230",
+            "BPM-max": "230"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "M.O.N.E.Y.(ダンカグ Special REMIX Ver.)",
+            "chapter": "DLC1",
+            "BPM-min": "135",
+            "BPM-max": "135"
+        },
+        "data": {
+            "E": "7",
+            "N": "13",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "インターネットサバイバー",
+            "chapter": "DLC1",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "恋色マスタースパーク",
+            "chapter": "DLC1",
+            "BPM-min": "169",
+            "BPM-max": "169"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "天つ風よ",
+            "chapter": "DLC2",
+            "BPM-min": "130",
+            "BPM-max": "130"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "15",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Flower Flag",
+            "chapter": "DLC2",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "14",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "SWEET BLUE ICE",
+            "chapter": "DLC2",
+            "BPM-min": "127",
+            "BPM-max": "127"
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Shout It Out Loud!!!",
+            "chapter": "DLC2",
+            "BPM-min": "171",
+            "BPM-max": "171"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "泡沫、哀のまほろば(cover ver.)",
+            "chapter": "DLC2",
+            "BPM-min": "155",
+            "BPM-max": "155"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "魔理沙は大変なものを盗んでいきました",
+            "chapter": "DLC2",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "4",
+            "N": "14",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "タイニーリトル・アジアンタム",
+            "chapter": "DLC2",
+            "BPM-min": "93",
+            "BPM-max": "93"
+        },
+        "data": {
+            "E": "4",
+            "N": "8",
+            "H": "14",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "千年幻想郷　～ History of the Moon",
+            "chapter": "DLC2",
+            "BPM-min": 149,
+            "BPM-max": 159
+        },
+        "data": {
+            "E": "8",
+            "N": "16",
+            "H": "21",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "今夜、少女じゃいられない",
+            "chapter": "DLC3",
+            "BPM-min": "195",
+            "BPM-max": "195"
+        },
+        "data": {
+            "E": "6",
+            "N": "12",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "アタシマニア",
+            "chapter": "DLC3",
+            "BPM-min": "137",
+            "BPM-max": "137"
+        },
+        "data": {
+            "E": "2",
+            "N": "7",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Liminality",
+            "chapter": "DLC3",
+            "BPM-min": "145",
+            "BPM-max": "145"
+        },
+        "data": {
+            "E": "12",
+            "N": "17",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "ハレルヤが聞こえる",
+            "chapter": "DLC3",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "6",
+            "N": "10",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "華鳥風月",
+            "chapter": "DLC3",
+            "BPM-min": "123",
+            "BPM-max": "123"
+        },
+        "data": {
+            "E": "2",
+            "N": "7",
+            "H": "15",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "無意識レクイエム(cosmobsp rmx)",
+            "chapter": "DLC3",
+            "BPM-min": "230",
+            "BPM-max": "230"
+        },
+        "data": {
+            "E": "10",
+            "N": "16",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "輝かしき弱肉強食の掟",
+            "chapter": "DLC3",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "星を廻せ月より速く",
+            "chapter": "DLC4",
+            "BPM-min": "182",
+            "BPM-max": "182"
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Dancing Dollz feat. cold kiss",
+            "chapter": "DLC4",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "患部で止まってすぐ溶ける～狂気の優曇華院",
+            "chapter": "DLC4",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "HAZARD☢AREA",
+            "chapter": "DLC4",
+            "BPM-min": "194",
+            "BPM-max": "194"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "VOLUPTÉ（Game Edit）",
+            "chapter": "DLC4",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "sparkle light",
+            "chapter": "DLC4",
+            "BPM-min": "126",
+            "BPM-max": "126"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "亡き王女の為のセプテット",
+            "chapter": "DLC4",
+            "BPM-min": 127,
+            "BPM-max": 145
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "23",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "U.N. Owen Was Hero?",
+            "chapter": "無料DLC",
+            "BPM-min": 101,
+            "BPM-max": 152
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "19",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "また紫桜の下に",
+            "chapter": "無料DLC",
+            "BPM-min": "102",
+            "BPM-max": "102"
+        },
+        "data": {
+            "E": "8",
+            "N": "13",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "決別の旅",
+            "chapter": "無料DLC",
+            "BPM-min": "155",
+            "BPM-max": "155"
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "天衣無縫(not)innocent?",
+            "chapter": "無料DLC",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Help me, ERINNNNNN!!(新えーりん)",
+            "chapter": "無料DLC",
+            "BPM-min": "185",
+            "BPM-max": "185"
+        },
+        "data": {
+            "E": "7",
+            "N": "11",
+            "H": "17",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Necrolovania",
+            "chapter": "無料DLC",
+            "BPM-min": "235",
+            "BPM-max": "235"
+        },
+        "data": {
+            "E": "10",
+            "N": "14",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "空しき骸のメガロヴァニア",
+            "chapter": "無料DLC",
+            "BPM-min": "225",
+            "BPM-max": "225"
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "天地遍く治めるは我が[Ⅹ]Ⅶ条の神光",
+            "chapter": "DLC5",
+            "BPM-min": 125,
+            "BPM-max": 205
+        },
+        "data": {
+            "E": "9",
+            "N": "16",
+            "H": "26",
+            "L": "X"
+        }
+    },
+    {
+        "meta": {
+            "title": "Ultimate taste",
+            "chapter": "DLC5",
+            "BPM-min": 80,
+            "BPM-max": 200
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "Wind of Faith",
+            "chapter": "DLC5",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "14",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Stairway to Cherry Blossoms",
+            "chapter": "DLC5",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "21",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "最終鬼畜妹フランドール・S (原口沙輔は鬼畜なのか？Remix)",
+            "chapter": "DLC5",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "7",
+            "N": "15",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "恋色マスタースパーク ~ 爆音ジャズ ver.",
+            "chapter": "DLC5",
+            "BPM-min": 157,
+            "BPM-max": 165
+        },
+        "data": {
+            "E": "8",
+            "N": "15",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "冬召喚の足踏",
+            "chapter": "DLC5",
+            "BPM-min": 137,
+            "BPM-max": 144
+        },
+        "data": {
+            "E": "8",
+            "N": "16",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "世界秘封倶楽部化計画",
+            "chapter": "DLC5",
+            "BPM-min": "135",
+            "BPM-max": "135"
+        },
+        "data": {
+            "E": "2",
+            "N": "6",
+            "H": "15",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Rock 'n' Rock 'n' Beat",
+            "chapter": "DLC5",
+            "BPM-min": "137",
+            "BPM-max": "137"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "神々が恋した幻想郷",
+            "chapter": "DLC5",
+            "BPM-min": 139,
+            "BPM-max": 143
+        },
+        "data": {
+            "E": "4",
+            "N": "13",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "ばんきちゃんはもう誰にも止められない",
+            "chapter": "DLC6",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "8",
+            "N": "15",
+            "H": "22",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "ツキカケ (feat. Coro)",
+            "chapter": "DLC6",
+            "BPM-min": "100",
+            "BPM-max": "100"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "18",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "Lamento (Dankagu Edit)",
+            "chapter": "DLC6",
+            "BPM-min": "210",
+            "BPM-max": "210"
+        },
+        "data": {
+            "E": "3",
+            "N": "13",
+            "H": "20",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Rough Sea (Game Edit)",
+            "chapter": "DLC6",
+            "BPM-min": "132",
+            "BPM-max": "132"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Tenacity",
+            "chapter": "DLC6",
+            "BPM-min": "165",
+            "BPM-max": "165"
+        },
+        "data": {
+            "E": "5",
+            "N": "16",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Witches Rule (SIRIUS Remix)",
+            "chapter": "DLC6",
+            "BPM-min": "145",
+            "BPM-max": "145"
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Idoratrize World",
+            "chapter": "DLC6",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "6",
+            "N": "12",
+            "H": "17",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "HUNDRED DUOVIGINTILLION ARROWS feat. itori",
+            "chapter": "DLC6",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Subliminal Seduction",
+            "chapter": "DLC6",
+            "BPM-min": 110,
+            "BPM-max": 300
+        },
+        "data": {
+            "E": "13",
+            "N": "17",
+            "H": "24",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "世界は可愛く出来ている",
+            "chapter": "DLC6",
+            "BPM-min": "169",
+            "BPM-max": "169"
+        },
+        "data": {
+            "E": "7",
+            "N": "15",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Exteeend!!",
+            "chapter": "DLC7",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "6",
+            "N": "16",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "STNC",
+            "chapter": "DLC7",
+            "BPM-min": "202",
+            "BPM-max": "202"
+        },
+        "data": {
+            "E": "12",
+            "N": "17",
+            "H": "24",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "Mishery(Dankagu Edit)",
+            "chapter": "DLC7",
+            "BPM-min": "153",
+            "BPM-max": "153"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "・－・・ －－－ ・・・－ ・",
+            "chapter": "DLC7",
+            "BPM-min": "127",
+            "BPM-max": "127"
+        },
+        "data": {
+            "E": "4",
+            "N": "14",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "Midnight Syndrome",
+            "chapter": "DLC7",
+            "BPM-min": "135",
+            "BPM-max": "135"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "壊れた人形のマーチ(SA ver.)",
+            "chapter": "DLC7",
+            "BPM-min": "132",
+            "BPM-max": "132"
+        },
+        "data": {
+            "E": "3",
+            "N": "7",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "不定形アバター",
+            "chapter": "DLC7",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "4",
+            "N": "11",
+            "H": "21",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "sharp edge",
+            "chapter": "DLC7",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "クレプスクルム",
+            "chapter": "DLC7",
+            "BPM-min": "125",
+            "BPM-max": "125"
+        },
+        "data": {
+            "E": "2",
+            "N": "6",
+            "H": "15",
+            "L": "22"
+        }
+    },
+    {
+        "meta": {
+            "title": "デザイアドライブ",
+            "chapter": "DLC7",
+            "BPM-min": "158",
+            "BPM-max": "158"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "17",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Re:Border of Life",
+            "chapter": "DLC8",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "8",
+            "N": "16",
+            "H": "25",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "myth?",
+            "chapter": "DLC8",
+            "BPM-min": "186",
+            "BPM-max": "186"
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "23",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "ハートインワンダーランド",
+            "chapter": "DLC8",
+            "BPM-min": "181",
+            "BPM-max": "181"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "東方妖々夢 ～the maximum moving about～",
+            "chapter": "DLC8",
+            "BPM-min": "198",
+            "BPM-max": "198"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "HEAT WAVER! (feat. らっぷびと, Fra)",
+            "chapter": "DLC8",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "8",
+            "N": "15",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "五秒革命前夜",
+            "chapter": "DLC8",
+            "BPM-min": "136",
+            "BPM-max": "136"
+        },
+        "data": {
+            "E": "3",
+            "N": "12",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "PRESERVED VAMPIRE",
+            "chapter": "DLC8",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "4",
+            "N": "10",
+            "H": "22",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "緋色月下、狂咲ノ絶 15th Anniversary Remix nayuta.ver",
+            "chapter": "DLC8",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "うたかた",
+            "chapter": "DLC8",
+            "BPM-min": "116",
+            "BPM-max": "116"
+        },
+        "data": {
+            "E": "2",
+            "N": "5",
+            "H": "13",
+            "L": "18"
+        }
+    },
+    {
+        "meta": {
+            "title": "少女綺想曲　～ Dream Battle",
+            "chapter": "DLC8",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "3",
+            "N": "13",
+            "H": "22",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "廻れ幻想フェスティバル",
+            "chapter": "無料DLC",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "19",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Xeno Phantasm",
+            "chapter": "DLC9",
+            "BPM-min": "212",
+            "BPM-max": "212"
+        },
+        "data": {
+            "E": "10",
+            "N": "17",
+            "H": "26",
+            "L": "X"
+        }
+    },
+    {
+        "meta": {
+            "title": "Absolute Queen",
+            "chapter": "DLC9",
+            "BPM-min": "220",
+            "BPM-max": "220"
+        },
+        "data": {
+            "E": "11",
+            "N": "17",
+            "H": "25",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "星色夜空",
+            "chapter": "DLC9",
+            "BPM-min": "124",
+            "BPM-max": "124"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "16",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "孤独月",
+            "chapter": "DLC9",
+            "BPM-min": "122",
+            "BPM-max": "122"
+        },
+        "data": {
+            "E": "2",
+            "N": "9",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "ケロ⑨destiny - type130",
+            "chapter": "DLC9",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Alice Maestera(REBIRTHED)",
+            "chapter": "DLC9",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Necromantic",
+            "chapter": "DLC9",
+            "BPM-min": "144",
+            "BPM-max": "144"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "16",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "酒鬼☆RaiRai!!!",
+            "chapter": "DLC9",
+            "BPM-min": 128,
+            "BPM-max": 152
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Calamity Fortune",
+            "chapter": "DLC9",
+            "BPM-min": "200",
+            "BPM-max": "200"
+        },
+        "data": {
+            "E": "12",
+            "N": "17",
+            "H": "24",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "偶像に世界を委ねて　～ Idoratrize World",
+            "chapter": "DLC9",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "8",
+            "N": "16",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "打打音泉 (feat. 雨天決行)",
+            "chapter": "DLC10",
+            "BPM-min": "158",
+            "BPM-max": "158"
+        },
+        "data": {
+            "E": "4",
+            "N": "14",
+            "H": "23",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Flame of Nuclear(Dankagu Edit)",
+            "chapter": "DLC10",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "18",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Sunlight Diamonds (Violet Delta Remix)",
+            "chapter": "DLC10",
+            "BPM-min": "128",
+            "BPM-max": "128"
+        },
+        "data": {
+            "E": "3",
+            "N": "10",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Bang Bang!",
+            "chapter": "DLC10",
+            "BPM-min": "150",
+            "BPM-max": "150"
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "19",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "バンパイアメイト",
+            "chapter": "DLC10",
+            "BPM-min": "170",
+            "BPM-max": "170"
+        },
+        "data": {
+            "E": "4",
+            "N": "12",
+            "H": "17",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "レプリカは嗤う",
+            "chapter": "DLC10",
+            "BPM-min": "178",
+            "BPM-max": "178"
+        },
+        "data": {
+            "E": "5",
+            "N": "9",
+            "H": "18",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "夜が降りてくる　～ Evening Star　LSDj Remix (Dankagu Edit)",
+            "chapter": "DLC10",
+            "BPM-min": "176",
+            "BPM-max": "176"
+        },
+        "data": {
+            "E": "9",
+            "N": "13",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Lunatic Princess",
+            "chapter": "DLC10",
+            "BPM-min": "154",
+            "BPM-max": "154"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Who killed U.N.Owen",
+            "chapter": "DLC10",
+            "BPM-min": "127",
+            "BPM-max": "127"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "17",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ほおずきみたいに紅い魂",
+            "chapter": "DLC10",
+            "BPM-min": "145",
+            "BPM-max": "145"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "17",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "フラワリングデイズ",
+            "chapter": "DLC11",
+            "BPM-min": "148",
+            "BPM-max": "148"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "21",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "Burning ALIVER!",
+            "chapter": "DLC11",
+            "BPM-min": "192",
+            "BPM-max": "192"
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Crossed × Melody",
+            "chapter": "DLC11",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "4",
+            "N": "10",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "【劇場版】天火一音ゲーマーちやりの逆襲",
+            "chapter": "DLC11",
+            "BPM-min": "244",
+            "BPM-max": "244"
+        },
+        "data": {
+            "E": "8",
+            "N": "15",
+            "H": "24",
+            "L": "30"
+        }
+    },
+    {
+        "meta": {
+            "title": "ヴワル魔法図書館 (Jazz & Chill Edit)",
+            "chapter": "DLC11",
+            "BPM-min": "115",
+            "BPM-max": "115"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "18",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "MagicPhilia (Chimera Edit)",
+            "chapter": "DLC11",
+            "BPM-min": "140",
+            "BPM-max": "140"
+        },
+        "data": {
+            "E": "5",
+            "N": "11",
+            "H": "18",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "双尾ステップ",
+            "chapter": "DLC11",
+            "BPM-min": "164",
+            "BPM-max": "164"
+        },
+        "data": {
+            "E": "6",
+            "N": "14",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "枯れ岸に咲く",
+            "chapter": "DLC11",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "20",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "Call of Mirage (Game Edit)",
+            "chapter": "DLC11",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "25",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "弾幕を持て、バレットフィリア達よ",
+            "chapter": "DLC11",
+            "BPM-min": "174",
+            "BPM-max": "174"
+        },
+        "data": {
+            "E": "5",
+            "N": "13",
+            "H": "24",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "DeitieSpeed Phantasm",
+            "chapter": "DLC12",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "11",
+            "N": "16",
+            "H": "24",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "永月",
+            "chapter": "DLC12",
+            "BPM-min": 152,
+            "BPM-max": 170
+        },
+        "data": {
+            "E": "6",
+            "N": "12",
+            "H": "22",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "s.c.a.r.l.e.t - Dankagu Edit -",
+            "chapter": "DLC12",
+            "BPM-min": "165",
+            "BPM-max": "165"
+        },
+        "data": {
+            "E": "3",
+            "N": "8",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "夢は時空を越えて",
+            "chapter": "DLC12",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "16",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Grip & Break down !!",
+            "chapter": "DLC12",
+            "BPM-min": "160",
+            "BPM-max": "160"
+        },
+        "data": {
+            "E": "6",
+            "N": "13",
+            "H": "19",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ラストオカルトファンタジー",
+            "chapter": "DLC12",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "7",
+            "N": "12",
+            "H": "18",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "オーディエンスを沸かす程度の能力 feat.タイツォン",
+            "chapter": "DLC12",
+            "BPM-min": "216",
+            "BPM-max": "216"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "18",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "CENSORED!!",
+            "chapter": "DLC12",
+            "BPM-min": "195",
+            "BPM-max": "195"
+        },
+        "data": {
+            "E": "6",
+            "N": "15",
+            "H": "25",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "Armageddon",
+            "chapter": "DLC12",
+            "BPM-min": "210",
+            "BPM-max": "210"
+        },
+        "data": {
+            "E": "7",
+            "N": "14",
+            "H": "26",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "クレイジーバックダンサーズ",
+            "chapter": "DLC12",
+            "BPM-min": "172",
+            "BPM-max": "172"
+        },
+        "data": {
+            "E": "4",
+            "N": "8",
+            "H": "18",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "揺籃の唄",
+            "chapter": "無料DLC",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "2",
+            "N": "7",
+            "H": "13",
+            "L": "20"
+        }
+    },
+    {
+        "meta": {
+            "title": "『モノポリスティックタイクーン』",
+            "chapter": "無料DLC",
+            "BPM-min": "152",
+            "BPM-max": "152"
+        },
+        "data": {
+            "E": "2",
+            "N": "7",
+            "H": "15",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "まちかどの『みこさま』",
+            "chapter": "無料DLC",
+            "BPM-min": "165",
+            "BPM-max": "165"
+        },
+        "data": {
+            "E": "2",
+            "N": "7",
+            "H": "15",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Re:Unknown X (marasy with 弦楽四重奏)",
+            "chapter": "無料DLC",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "9",
+            "N": "15",
+            "H": "24",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "唯一無二のシミュラークル",
+            "chapter": "無料DLC",
+            "BPM-min": "150~155",
+            "BPM-max": "150~155"
+        },
+        "data": {
+            "E": "9",
+            "N": "16",
+            "H": "24",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "wish",
+            "chapter": "DLC13",
+            "BPM-min": "210",
+            "BPM-max": "210"
+        },
+        "data": {
+            "E": "12",
+            "N": "18",
+            "H": "25",
+            "L": "29"
+        }
+    },
+    {
+        "meta": {
+            "title": "We Loved Gensokyo",
+            "chapter": "DLC13",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "10",
+            "N": "14",
+            "H": "24",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "night::escape(two);",
+            "chapter": "DLC13",
+            "BPM-min": "130",
+            "BPM-max": "130"
+        },
+        "data": {
+            "E": "3",
+            "N": "7",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "チルノのパーフェクトさんすう学園",
+            "chapter": "DLC13",
+            "BPM-min": "179",
+            "BPM-max": "179"
+        },
+        "data": {
+            "E": "6",
+            "N": "10",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Melody!",
+            "chapter": "DLC13",
+            "BPM-min": "175",
+            "BPM-max": "175"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "16",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "完全犯罪⑥⑥BANG!!",
+            "chapter": "DLC13",
+            "BPM-min": "211",
+            "BPM-max": "211"
+        },
+        "data": {
+            "E": "8",
+            "N": "14",
+            "H": "20",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "さっきゅんライト(2025)",
+            "chapter": "DLC13",
+            "BPM-min": "123",
+            "BPM-max": "123"
+        },
+        "data": {
+            "E": "5",
+            "N": "9",
+            "H": "20",
+            "L": "24"
+        }
+    },
+    {
+        "meta": {
+            "title": "ネクロファンタジア ～ Arr.Demetori",
+            "chapter": "DLC13",
+            "BPM-min": "180",
+            "BPM-max": "180"
+        },
+        "data": {
+            "E": "5",
+            "N": "12",
+            "H": "22",
+            "L": "28"
+        }
+    },
+    {
+        "meta": {
+            "title": "Sweet Requiem",
+            "chapter": "DLC13",
+            "BPM-min": "190",
+            "BPM-max": "190"
+        },
+        "data": {
+            "E": "3",
+            "N": "9",
+            "H": "19",
+            "L": "27"
+        }
+    },
+    {
+        "meta": {
+            "title": "OIIA CHEN HOUSE",
+            "chapter": "DLC13",
+            "BPM-min": "132",
+            "BPM-max": "132"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "21",
+            "L": "26"
+        }
+    },
+    {
+        "meta": {
+            "title": "高速メリーゴーランド",
+            "chapter": "DLC13",
+            "BPM-min": "165",
+            "BPM-max": "165"
+        },
+        "data": {
+            "E": "5",
+            "N": "8",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "魔理沙になりたい！",
+            "chapter": "DLC13",
+            "BPM-min": "194",
+            "BPM-max": "194"
+        },
+        "data": {
+            "E": "5",
+            "N": "10",
+            "H": "21",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Floating Darkness…",
+            "chapter": "DLC13",
+            "BPM-min": "182",
+            "BPM-max": "182"
+        },
+        "data": {
+            "E": "4",
+            "N": "9",
+            "H": "17",
+            "L": "25"
+        }
+    },
+    {
+        "meta": {
+            "title": "Shanghaihai",
+            "chapter": "DLC13",
+            "BPM-min": "126",
+            "BPM-max": "126"
+        },
+        "data": {
+            "E": "5",
+            "N": "9",
+            "H": "17",
+            "L": "23"
+        }
+    },
+    {
+        "meta": {
+            "title": "今宵は飄逸なエゴイスト(Live ver)　～ Egoistic Flowers.",
+            "chapter": "DLC13",
+            "BPM-min": "174",
+            "BPM-max": "174"
+        },
+        "data": {
+            "E": "5",
+            "N": "8",
+            "H": "17",
+            "L": "27"
+        }
+    }
+]
